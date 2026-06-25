@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Behnam Rahimi - Mechanical Project Engineer</title>
+    <meta name="description" content="Professional portfolio of Behnam Rahimi, Mechanical Project Engineer and Design Engineer with over 5 years of experience.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="lang-en dark-theme">
+    <!-- Canvas for galaxy background -->
+    <canvas id="galaxy-canvas"></canvas>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                BEHNAM<span class="logo-accent">.R</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link">
+                    <span class="lang-en">About</span>
+                    <span class="lang-de">Über mich</span>
+                </a>
+                <a href="#experience" class="nav-link">
+                    <span class="lang-en">Experience</span>
+                    <span class="lang-de">Erfahrung</span>
+                </a>
+                <a href="#education" class="nav-link">
+                    <span class="lang-en">Education</span>
+                    <span class="lang-de">Ausbildung</span>
+                </a>
+                <a href="#skills" class="nav-link">
+                    <span class="lang-en">Skills</span>
+                    <span class="lang-de">Fähigkeiten</span>
+                </a>
+                <a href="#downloads" class="nav-link">
+                    <span class="lang-en">Downloads</span>
+                    <span class="lang-de">Downloads</span>
+                </a>
+            </nav>
+            <div class="nav-actions">
+                <!-- Language Toggle -->
+                <button id="lang-toggle" class="btn-icon" aria-label="Toggle Language" title="Toggle Language">
+                    <span class="lang-en">DE</span>
+                    <span class="lang-de">EN</span>
+                </button>
+                <!-- Theme Toggle -->
+                <button id="theme-toggle" class="btn-icon" aria-label="Toggle Theme" title="Toggle Theme">
+                    <span class="theme-icon-light">☀️</span>
+                    <span class="theme-icon-dark">🌙</span>
+                </button>
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-toggle" class="mobile-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-container">
+                <div class="hero-image-wrapper">
+                    <img src="images/avatar_placeholder.png" alt="Behnam Rahimi Profile Photo" class="hero-image">
+                    <div class="image-glow"></div>
+                </div>
+                <div class="hero-text-content">
+                    <h1 class="hero-title">
+                        <span class="greeting lang-en">Hello, I'm</span>
+                        <span class="greeting lang-de">Hallo, ich bin</span>
+                        <br>
+                        <span class="name-highlight">Behnam Rahimi</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        <span class="lang-en">Mechanical Project Engineer | Design Engineer</span>
+                        <span class="lang-de">Projektingenieur Maschinenbau | Konstruktionsingenieur</span>
+                    </h2>
+                    <p class="hero-description">
+                        <span class="lang-en">Over 5 years of experience leading 40+ industrial projects, specialized in mechanical design, project management, and manufacturing engineering. Ready to relocate to Germany.</span>
+                        <span class="lang-de">Über 5 Jahre Erfahrung in der Leitung von 40+ Industrieprojekten, spezialisiert auf mechanische Konstruktion, Projektmanagement und Fertigungstechnik. Bereit zur Relokation nach Deutschland.</span>
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#downloads" class="btn btn-primary">
+                            <span class="lang-en">Download CV</span>
+                            <span class="lang-de">Lebenslauf laden</span>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span class="lang-en">Contact Me</span>
+                            <span class="lang-de">Kontakt</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about-section" id="about">
+            <div class="section-container">
+                <h3 class="section-title">
+                    <span class="lang-en">Personal Profile</span>
+                    <span class="lang-de">Persönliches Profil</span>
+                </h3>
+                <div class="about-card">
+                    <p class="about-text lang-en">
+                        Results-oriented Mechanical Engineer with over 5 years of experience in mechanical design, project management, and manufacturing engineering. Successfully executed 40+ industrial projects from concept to delivery, with experience leading interdisciplinary teams and coordinating international suppliers. Proven track record of reducing project costs by 10% and project lead times by 30% through process optimization and lean methodologies. Proficient in SolidWorks, CATIA, and MS Project. Holds Goethe B2 German certificate and is seeking a position as a Mechanical Project Engineer in Germany. Requires work visa sponsorship.
+                    </p>
+                    <p class="about-text lang-de">
+                        Ergebnisorientierter Maschinenbauingenieur mit über 5 Jahren Erfahrung in mechanischer Konstruktion, Projektmanagement und Fertigungstechnik. Erfolgreiche Durchführung von 40+ Industrieprojekten von der Konzeptphase bis zur Auslieferung, mit Erfahrung in der Leitung interdisziplinärer Teams und der Koordination internationaler Lieferanten. Nachweisliche Senkung der Projektkosten um 10% und der Projektlaufzeit um 30% durch Prozessoptimierung und schlanke Methoden. Sicherer Umgang mit SolidWorks, CATIA und MS Project. Verfügt über Goethe B2 Deutsch-Zertifikat und sucht eine Position als Projektingenieur Maschinenbau in Deutschland. Benötigt Arbeitsvisum-Sponsoring.
+                    </p>
+                    <div class="quick-facts-grid">
+                        <div class="fact-item">
+                            <span class="fact-label lang-en">Goethe Certificate</span>
+                            <span class="fact-label lang-de">Goethe-Zertifikat</span>
+                            <span class="fact-value">Deutsch B2 (Aug 2024)</span>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-label lang-en">Availability</span>
+                            <span class="fact-label lang-de">Verfügbarkeit</span>
+                            <span class="fact-value lang-en">4-6 Weeks</span>
+                            <span class="fact-value lang-de">4-6 Wochen</span>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-label lang-en">Relocation</span>
+                            <span class="fact-label lang-de">Relokation</span>
+                            <span class="fact-value lang-en">Germany (Nationwide)</span>
+                            <span class="fact-value lang-de">Deutschlandweit</span>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-label lang-en">Visa Status</span>
+                            <span class="fact-label lang-de">Visumstatus</span>
+                            <span class="fact-value lang-en">Requires Sponsorship</span>
+                            <span class="fact-value lang-de">Benötigt Sponsoring</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="section experience-section" id="experience">
+            <div class="section-container">
+                <h3 class="section-title">
+                    <span class="lang-en">Work Experience</span>
+                    <span class="lang-de">Berufserfahrung</span>
+                </h3>
+                <div class="timeline">
+                    <!-- Experience Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div class="job-meta">
+                                    <h4 class="job-title">
+                                        <span class="lang-en">Mechanical Project Engineer (Project Manager)</span>
+                                        <span class="lang-de">Projektingenieur Maschinenbau (Projektleiter)</span>
+                                    </h4>
+                                    <h5 class="company-name">Faraz Mechanic Co.</h5>
+                                </div>
+                                <div class="job-date-location">
+                                    <span class="job-date">
+                                        <span class="lang-en">Oct 2018 - Present</span>
+                                        <span class="lang-de">Oktober 2018 - heute</span>
+                                    </span>
+                                    <span class="job-location">Tehran, Iran</span>
+                                </div>
+                            </div>
+                            <ul class="job-highlights lang-en">
+                                <li>Led 40+ industrial projects from design to delivery, completing them on time and within budget.</li>
+                                <li>Managed a team of 10 full-time employees and coordinated 20+ external subcontractors and suppliers.</li>
+                                <li>Designed mechanical components and assemblies using SolidWorks and CATIA, applying GD&T standards.</li>
+                                <li>Reduced project lead times by 30% through workflow optimization and resource reallocation.</li>
+                                <li>Reduced overall project costs by 10% through strategic supplier negotiations and procurement management.</li>
+                                <li>Created Bills of Materials (BOM), technical drawings, design documentation, and ISO 9001-compliant quality reports.</li>
+                                <li>Conducted project risk assessments and implemented proactive risk mitigation strategies.</li>
+                            </ul>
+                            <ul class="job-highlights lang-de">
+                                <li>Leitung von 40+ Industrieprojekten von der Konstruktion bis zur Auslieferung mit termingerechter und budgetgerechter Fertigstellung.</li>
+                                <li>Führung eines Teams von 10 festangestellten Mitarbeitern und Koordination von 20+ externen Subunternehmern und Lieferanten.</li>
+                                <li>Konstruktion mechanischer Bauteile und Baugruppen mit SolidWorks und CATIA unter Anwendung von GD&T-Normen.</li>
+                                <li>Verkürzung der Projektlaufzeiten um 30% durch Arbeitsablaufoptimierung und Ressourcenumschichtung.</li>
+                                <li>Senkung der Gesamtprojektkosten um 10% durch strategische Lieferantenverhandlungen und Beschaffungsmanagement.</li>
+                                <li>Erstellung von Stücklisten (BOM), technischen Zeichnungen, Konstruktionsunterlagen und ISO 9001-konformen Qualitätsberichten.</li>
+                                <li>Durchführung von Projektrisikobewertungen und Implementierung von proaktiven Maßnahmen zur Risikominimierung.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div class="job-meta">
+                                    <h4 class="job-title">
+                                        <span class="lang-en">Freelance Design Engineer (Mechanical)</span>
+                                        <span class="lang-de">Freiberuflicher Konstruktionsingenieur (Maschinenbau)</span>
+                                    </h4>
+                                    <h5 class="company-name">
+                                        <span class="lang-en">Self-Employed</span>
+                                        <span class="lang-de">Selbstständig</span>
+                                    </h5>
+                                </div>
+                                <div class="job-date-location">
+                                    <span class="job-date">
+                                        <span class="lang-en">Mar 2017 - Sep 2018</span>
+                                        <span class="lang-de">März 2017 - September 2018</span>
+                                    </span>
+                                    <span class="job-location">Isfahan, Iran</span>
+                                </div>
+                            </div>
+                            <ul class="job-highlights lang-en">
+                                <li>Designed mechanical industrial components and assemblies for various clients.</li>
+                                <li>Developed 3D CAD models using CATIA and created detailed manufacturing drawings.</li>
+                                <li>Improved product manufacturability, reducing production waste by 15%.</li>
+                                <li>Collaborated closely with clients during prototype phases and design iterations.</li>
+                            </ul>
+                            <ul class="job-highlights lang-de">
+                                <li>Konstruktion mechanischer Industriekomponenten und Baugruppen für diverse Kunden.</li>
+                                <li>Entwicklung von 3D-CAD-Modellen mit CATIA und Erstellung detaillierter Fertigungszeichnungen.</li>
+                                <li>Verbesserung der Produktfertigbarkeit mit Reduzierung des Produktionsausschusses um 15%.</li>
+                                <li>Enge Zusammenarbeit mit Kunden während der Prototypenphase und Designiterationen.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="section education-section" id="education">
+            <div class="section-container">
+                <h3 class="section-title">
+                    <span class="lang-en">Education & Certificates</span>
+                    <span class="lang-de">Ausbildung & Zertifikate</span>
+                </h3>
+                <div class="education-grid">
+                    <!-- Education Card -->
+                    <div class="edu-card">
+                        <div class="card-icon">🎓</div>
+                        <h4 class="edu-degree">
+                            <span class="lang-en">Bachelor of Science (B.Sc.) in Mechanical Engineering</span>
+                            <span class="lang-de">Bachelor of Science (B.Sc.) Maschinenbau</span>
+                        </h4>
+                        <h5 class="edu-field">
+                            <span class="lang-en">Manufacturing and Production Engineering</span>
+                            <span class="lang-de">Fertigungs- und Produktionstechnik</span>
+                        </h5>
+                        <p class="edu-institution">Islamic Azad University, Najafabad Branch - Iran</p>
+                        <span class="edu-date">2011 - 2016</span>
+                    </div>
+
+                    <!-- Certificates Card -->
+                    <div class="edu-card">
+                        <div class="card-icon">📜</div>
+                        <h4 class="edu-degree">
+                            <span class="lang-en">Certificates</span>
+                            <span class="lang-de">Zertifikate</span>
+                        </h4>
+                        <ul class="certs-list">
+                            <li>
+                                <strong>Goethe-Zertifikat B2</strong> - German Language Proficiency (August 2024)
+                            </li>
+                            <li>
+                                <strong>Mechanical Design Certificate (CAD)</strong>
+                            </li>
+                            <li>
+                                <strong>Python Programming Course</strong> - Complete training certification
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section skills-section" id="skills">
+            <div class="section-container">
+                <h3 class="section-title">
+                    <span class="lang-en">Technical Skills & Expertise</span>
+                    <span class="lang-de">Technische Fähigkeiten & Fachkenntnisse</span>
+                </h3>
+                <div class="skills-grid">
+                    <!-- Skill Category 1 -->
+                    <div class="skill-category-card">
+                        <h4 class="category-title">
+                            <span class="lang-en">Engineering & Design</span>
+                            <span class="lang-de">Konstruktion & Entwicklung</span>
+                        </h4>
+                        <ul class="skills-list">
+                            <li>Mechanical Design (CAD)</li>
+                            <li>GD&T Standards</li>
+                            <li>Bill of Materials (BOM)</li>
+                            <li>Quality Assurance (ISO 9001)</li>
+                            <li>Manufacturing Engineering</li>
+                            <li>Risk Assessment & Mitigation</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Category 2 -->
+                    <div class="skill-category-card">
+                        <h4 class="category-title">
+                            <span class="lang-en">Project Management</span>
+                            <span class="lang-de">Projektmanagement</span>
+                        </h4>
+                        <ul class="skills-list">
+                            <li>Project Planning & Scheduling</li>
+                            <li>Resource Reallocation</li>
+                            <li>Technical Procurement</li>
+                            <li>Supplier & Vendor Management</li>
+                            <li>Interdisciplinary Team Leadership</li>
+                            <li>Cost Control & Reduction</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Category 3 -->
+                    <div class="skill-category-card">
+                        <h4 class="category-title">
+                            <span class="lang-en">Practical Machinery</span>
+                            <span class="lang-de">Praktische Kompetenzen</span>
+                        </h4>
+                        <ul class="skills-list">
+                            <li>Milling Machines & Lathes</li>
+                            <li>Machining Jigs & Fixtures</li>
+                            <li>Parts Inspection Control Gauges</li>
+                            <li>Barrel-type Deburring Machines</li>
+                            <li>Lapping and Rolling Processes</li>
+                            <li>PowerMILL CAM Software</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Category 4 -->
+                    <div class="skill-category-card">
+                        <h4 class="category-title">
+                            <span class="lang-en">Software & Languages</span>
+                            <span class="lang-de">Software & Sprachen</span>
+                        </h4>
+                        <div class="sub-skills-section">
+                            <h5>Software</h5>
+                            <div class="software-badges">
+                                <span class="badge">SolidWorks</span>
+                                <span class="badge">CATIA</span>
+                                <span class="badge">PowerMILL</span>
+                                <span class="badge">MS Project</span>
+                                <span class="badge">MS Excel</span>
+                                <span class="badge">Python</span>
+                            </div>
+                        </div>
+                        <div class="sub-skills-section" style="margin-top: 1.5rem;">
+                            <h5 class="lang-en">Languages</h5>
+                            <h5 class="lang-de">Sprachen</h5>
+                            <ul class="languages-levels">
+                                <li>
+                                    <span class="lang-name lang-en">Persian</span>
+                                    <span class="lang-name lang-de">Persisch</span>
+                                    <span class="lang-level lang-en">Native</span>
+                                    <span class="lang-level lang-de">Muttersprache</span>
+                                </li>
+                                <li>
+                                    <span class="lang-name">Deutsch</span>
+                                    <span class="lang-level">B2 (Goethe-Zertifikat)</span>
+                                </li>
+                                <li>
+                                    <span class="lang-name">English</span>
+                                    <span class="lang-level">B2</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interests & Hobbies nested here beautifully -->
+                <div class="interests-container">
+                    <h4 class="interests-title">
+                        <span class="lang-en">Interests & Hobbies</span>
+                        <span class="lang-de">Interessen & Hobbys</span>
+                    </h4>
+                    <div class="interests-row">
+                        <div class="interest-badge">
+                            <span class="interest-icon">🏋️‍♂️</span>
+                            <span class="lang-en">Fitness & Swimming</span>
+                            <span class="lang-de">Fitness & Schwimmen</span>
+                        </div>
+                        <div class="interest-badge">
+                            <span class="interest-icon">🥾</span>
+                            <span class="lang-en">Nature & Hiking</span>
+                            <span class="lang-de">Natur & Wandern</span>
+                        </div>
+                        <div class="interest-badge">
+                            <span class="interest-icon">♟️</span>
+                            <span class="lang-en">Chess</span>
+                            <span class="lang-de">Schach</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Downloads Section -->
+        <section class="section downloads-section" id="downloads">
+            <div class="section-container">
+                <h3 class="section-title">
+                    <span class="lang-en">Download Resume</span>
+                    <span class="lang-de">Lebenslauf Herunterladen</span>
+                </h3>
+                <p class="section-subtitle">
+                    <span class="lang-en">Get a printer-friendly PDF version of my professional CV.</span>
+                    <span class="lang-de">Laden Sie eine druckfreundliche PDF-Version meines Lebenslaufs herunter.</span>
+                </p>
+                <div class="downloads-grid">
+                    <!-- Download Card EN -->
+                    <div class="download-card">
+                        <div class="download-lang-flag">🇬🇧</div>
+                        <h4 class="download-card-title">English Resume</h4>
+                        <p class="download-card-desc">Complete professional CV formatted in English language.</p>
+                        <a href="pdf/cv_en.pdf" download="Behnam_Rahimi_CV_EN.pdf" class="btn btn-primary btn-download" id="download-btn-en">
+                            <span class="download-icon">📥</span> Download PDF (EN)
+                        </a>
+                    </div>
+
+                    <!-- Download Card DE -->
+                    <div class="download-card">
+                        <div class="download-lang-flag">🇩🇪</div>
+                        <h4 class="download-card-title">Deutscher Lebenslauf</h4>
+                        <p class="download-card-desc">Vollständiger professioneller Lebenslauf in deutscher Sprache.</p>
+                        <a href="pdf/cv_de.pdf" download="Behnam_Rahimi_Lebenslauf_DE.pdf" class="btn btn-primary btn-download" id="download-btn-de">
+                            <span class="download-icon">📥</span> PDF herunterladen (DE)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+            <div class="section-container">
+                <h3 class="section-title">
+                    <span class="lang-en">Contact Info</span>
+                    <span class="lang-de">Kontaktinformationen</span>
+                </h3>
+                <div class="contact-card">
+                    <div class="contact-details">
+                        <!-- Email -->
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div class="contact-text">
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:rahimibehnam15@gmail.com" class="contact-value">rahimibehnam15@gmail.com</a>
+                            </div>
+                        </div>
+                        <!-- Phone -->
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div class="contact-text">
+                                <span class="contact-label">
+                                    <span class="lang-en">Phone</span>
+                                    <span class="lang-de">Telefon</span>
+                                </span>
+                                <a href="tel:+989130092483" class="contact-value">+98 913 009 2483</a>
+                            </div>
+                        </div>
+                        <!-- LinkedIn -->
+                        <div class="contact-item">
+                            <span class="contact-icon">🔗</span>
+                            <div class="contact-text">
+                                <span class="contact-label">LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/behnam-rahimi-b64585349/" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/behnam-rahimi-b64585349</a>
+                            </div>
+                        </div>
+                        <!-- Location -->
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div class="contact-text">
+                                <span class="contact-label">
+                                    <span class="lang-en">Location</span>
+                                    <span class="lang-de">Standort</span>
+                                </span>
+                                <span class="contact-value">Tehran, Iran</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Behnam Rahimi. All rights reserved.</p>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
